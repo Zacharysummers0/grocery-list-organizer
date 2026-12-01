@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grocery List Organizer</title>
+<style>
+body{font-family:Arial;background:#f0fdf4;padding:25px}
+main{max-width:450px;margin:auto;background:white;padding:25px;border-radius:12px}
+input,button{padding:12px;margin:8px 0;box-sizing:border-box}
+input{width:65%}
+button{background:#15803d;color:white;border:0;cursor:pointer}
+li{padding:12px;background:#dcfce7;margin:8px 0}
+.bought{text-decoration:line-through;color:gray}
+</style>
+</head>
+<body>
+<main>
+<h1>Grocery List Organizer</h1>
+<input id="item" placeholder="Enter grocery item">
+<button id="add">Add Item</button>
+<ul id="list"></ul>
+<p id="summary"></p>
+</main>
+<script>
+const item=document.getElementById("item");
+const list=document.getElementById("list");
+const summary=document.getElementById("summary");
+let groceries=JSON.parse(localStorage.getItem("groceryItems")||"[]");
+
+function save(){
+localStorage.setItem("groceryItems",JSON.stringify(groceries));
+render();
+}
+function render(){
+list.innerHTML="";
+groceries.forEach((g,i)=>{
+const li=document.createElement("li");
+const label=document.createElement("label");
+const cb=document.createElement("input");
+cb.type="checkbox";
+cb.checked=g.bought;
+cb.onchange=()=>{
+groceries[i].bought=cb.checked;
+save();
+};
+const name=document.createElement("span");
+name.textContent=" "+g.name;
+if(g.bought)name.className="bought";
+label.append(cb,name);
+const del=document.createElement("button");
+del.textContent="Remove";
+del.onclick=()=>{
+groceries.splice(i,1);
+save();
+};
+li.append(label,del);
+list.append(li);
+});
+summary.textContent="Purchased: "+
+groceries.filter(g=>g.bought).length+
+" / "+groceries.length;
+}
+document.getElementById("add").onclick=()=>{
+const name=item.value.trim();
+if(!name)return;
+groceries.push({name,bought:false});
+item.value="";
+save();
+};
+render();
+</script>
+</main>
+</body>
+</html>
