@@ -1,1 +1,12 @@
-# grocery-list-organizer
+# Grocery List Organizer
+
+A simple tool for organizing grocery items.
+
+## Features
+- Add grocery items
+- Remove items
+- Mark purchased items
+- Organize shopping lists
+
+## Purpose
+To make grocery shopping more organized.
