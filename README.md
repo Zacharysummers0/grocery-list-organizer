@@ -10,3 +10,5 @@ A simple tool for organizing grocery items.
 
 ## Purpose
 To make grocery shopping more organized.
+## Usage
+Create a shopping list and mark each item when it has been purchased.
