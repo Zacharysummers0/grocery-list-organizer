@@ -12,3 +12,5 @@ A simple tool for organizing grocery items.
 To make grocery shopping more organized.
 ## Usage
 Create a shopping list and mark each item when it has been purchased.
+## Example
+Create a shopping list containing milk, eggs, and bread.
