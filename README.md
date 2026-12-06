@@ -16,3 +16,6 @@ Create a shopping list and mark each item when it has been purchased.
 Create a shopping list containing milk, eggs, and bread.
 ## Project Goals
 Make grocery shopping more organized and efficient.
+## Key Benefits
+- Organized shopping lists
+- Easier item tracking
