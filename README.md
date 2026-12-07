@@ -19,3 +19,5 @@ Make grocery shopping more organized and efficient.
 ## Key Benefits
 - Organized shopping lists
 - Easier item tracking
+## Future Improvements
+- Add grocery item categories.
