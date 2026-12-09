@@ -21,3 +21,5 @@ Make grocery shopping more organized and efficient.
 - Easier item tracking
 ## Future Improvements
 - Add grocery item categories.
+## Usage Tips
+Review your grocery list before shopping.
