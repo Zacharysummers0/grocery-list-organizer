@@ -23,3 +23,5 @@ Make grocery shopping more organized and efficient.
 - Add grocery item categories.
 ## Usage Tips
 Review your grocery list before shopping.
+## Testing Checklist
+- [ ] Check grocery item addition and removal.
